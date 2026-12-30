@@ -1,0 +1,13 @@
+{
+	"node": "n8n-nodes-aivoicedb.aiVoiceDb",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Development"],
+	"resources": {
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/aivoicedb/n8n-nodes-aivoicedb"
+			}
+		]
+	}
+}
