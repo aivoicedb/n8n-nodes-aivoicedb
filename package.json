@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-aivoicedb",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n node that picks an ElevenLabs voice ID by use case and finds replacements for retired voice IDs. No API key.",
 	"license": "MIT",
 	"homepage": "https://aivoicedb.com",
